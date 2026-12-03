@@ -59,12 +59,23 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/shivrajtode/scarlet_xiaomi_sdm660">
+  <a href="https://github.com/shivrajtode/ExtraDim-NightLight-ReadingMode-Magisk">
     <picture>
-      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/static/card-scarlet-dark.svg">
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/static/card-scarlet-light.svg">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-scarlet-dark.svg">
-      <img src="assets/card-scarlet-light.svg" alt="Scarlet-X kernel. Fork of the Scarlet-X kernel source for tulip and other sdm660 phones. Fork, C. Opens the repository on GitHub." width="840">
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/static/card-extradim-dark.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/static/card-extradim-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-extradim-dark.svg">
+      <img src="assets/card-extradim-light.svg" alt="ExtraDim. Extra Dim, Night Light &amp; Reading Mode for ROMs that lack them. Auto-detect KCAL / SurfaceFlinger / backlight + QS tiles. Magisk, KernelSU. Opens the repository on GitHub." width="840">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/shivrajtode/ExtraDim-Magisk">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/static/card-extradim-magisk-dark.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/static/card-extradim-magisk-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-extradim-magisk-dark.svg">
+      <img src="assets/card-extradim-magisk-light.svg" alt="ExtraDim-Magisk. Real Extra Dim for ROMs that lack it. Colour-matrix dimming + Quick Settings tile. Magisk. Opens the repository on GitHub." width="840">
     </picture>
   </a>
 </p>
@@ -81,7 +92,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
-    <img src="assets/about-light.svg" alt="About phone. Device name: Shivraj. Test phone: Redmi Note 6 Pro (tulip). Android version: Custom ROM test builds. Kernel version: sdm660, Scarlet-X fork. Tools: Termux, adb, fastboot, SP Flash Tool." width="840">
+    <img src="assets/about-light.svg" alt="About phone. Device name: Shivraj. Test phone: Redmi Note 6 Pro (tulip). Android version: Custom ROM test builds. Kernel version: sdm660. Tools: Termux, adb, fastboot, SP Flash Tool." width="840">
   </picture>
 </p>
 

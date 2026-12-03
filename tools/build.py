@@ -50,18 +50,23 @@ PROJECTS = [
          chips=[("text", "Magisk"), ("text", "KernelSU")], icon="shield", shape="squircle",
          bg="secondaryContainer", fg="onSecondaryContainer", ibg="tertiary", ifg="onTertiary",
          radii=(108, 108, 108, 108)),
-    dict(slug="scarlet", title="Scarlet-X kernel", url="https://github.com/shivrajtode/scarlet_xiaomi_sdm660",
-         desc="Fork of the Scarlet-X kernel source for tulip and other sdm660 phones.",
-         chips=[("text", "Fork"), ("text", "C")], icon="chip", shape="gem",
+    dict(slug="extradim", title="ExtraDim", url="https://github.com/shivrajtode/ExtraDim-NightLight-ReadingMode-Magisk",
+         desc="Extra Dim, Night Light & Reading Mode for ROMs that lack them. Auto-detect KCAL / SurfaceFlinger / backlight + QS tiles.",
+         chips=[("text", "Magisk"), ("text", "KernelSU")], icon="phone", shape="sunny",
+         bg="primaryContainer", fg="onPrimaryContainer", ibg="secondaryContainer", ifg="onSecondaryContainer",
+         radii=(96, 96, 40, 40)),
+    dict(slug="extradim-magisk", title="ExtraDim-Magisk", url="https://github.com/shivrajtode/ExtraDim-Magisk",
+         desc="Real Extra Dim for ROMs that lack it. Colour-matrix dimming + Quick Settings tile.",
+         chips=[("text", "Magisk")], icon="chip", shape="burst",
          bg="surfaceContainerHigh", fg="onSurface", ibg="primaryContainer", ifg="onPrimaryContainer",
-         radii=(28, 28, 28, 28)),
+         radii=(48, 48, 48, 48)),
 ]
 
 ABOUT_ROWS = [
     ("person", "Device name", "Shivraj"),
     ("phone", "Test phone", "Redmi Note 6 Pro (tulip)"),
     ("flask", "Android version", "Custom ROM test builds"),
-    ("chip", "Kernel version", "sdm660, Scarlet-X fork"),
+    ("chip", "Kernel version", "sdm660"),
     ("terminal", "Tools", "Termux, adb, fastboot, SP Flash Tool"),
 ]
 
