@@ -65,11 +65,6 @@ PROJECTS = [
          chips=[("text", "All PCs")], icon="terminal", shape="cookie12",
          bg="primaryContainer", fg="onPrimaryContainer", ibg="tertiary", ifg="onTertiary",
          radii=(96, 40, 40, 96)),
-    dict(slug="aera", title="AERA", url="https://github.com/shivrajtode/android_device_xiaomi_tulip-AERA",
-         desc="AERA Recovery device tree and automated builder for Redmi Note 6 Pro (tulip).",
-         chips=[("text", "Recovery"), ("text", "tulip")], icon="chip", shape="pentagon",
-         bg="secondaryContainer", fg="onSecondaryContainer", ibg="primary", ifg="onPrimary",
-         radii=(40, 96, 96, 40)),
 ]
 
 ABOUT_ROWS = [
