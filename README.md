@@ -81,6 +81,28 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/shivrajtode/Flashkit-Desktop">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/static/card-flashkit-desktop-dark.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/static/card-flashkit-desktop-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-flashkit-desktop-dark.svg">
+      <img src="assets/card-flashkit-desktop-light.svg" alt="FlashKit Desktop. Flash, sideload and rescue Android devices over USB from your PC. One universal exe, no install. All PCs. Opens the repository on GitHub." width="840">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/shivrajtode/android_device_xiaomi_tulip-AERA">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/static/card-aera-dark.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/static/card-aera-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-aera-dark.svg">
+      <img src="assets/card-aera-light.svg" alt="AERA. AERA Recovery device tree and automated builder for Redmi Note 6 Pro (tulip). Recovery, tulip. Opens the repository on GitHub." width="840">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/static/divider-dark.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/static/divider-light.svg">
